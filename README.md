@@ -198,7 +198,3 @@ start/stop cycles. **It clears the scene: save your work first.**
 Thanks to Ron Kikinis, Steve Pieper and Maria Francesca Spadea for their
 supervision and support.
 
-## License
-
-To be decided by the authors before the first public release. The VITURE
-SDK is not included and is governed by VITURE's own terms.
